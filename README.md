@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,460 · **Forks**: 2,694 · **Open issues**: 6,618 · **Contributors**: 519
+- **Stars**: 41,460 · **Forks**: 2,694 · **Open issues**: 6,619 · **Contributors**: 519
 
 ## Totals (cumulative)
 
-- **Releases**: 153 · **Merged PRs**: 1655 · **Open PRs**: 186 · **Closed issues**: 4749 · **Open issues**: 1869 · **Commits**: 2358
+- **Releases**: 153 · **Merged PRs**: 1655 · **Open PRs**: 186 · **Closed issues**: 4749 · **Open issues**: 1870 · **Commits**: 2358
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-05 | 0 | 1 | 1 | 8 | 1 | 1 |
-| last720d | 2024-12-10 | 0 | 1 | 51 | 15 | 13 | 1 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 360d | 2025-12-06 | 0 | 1 | 1 | 8 | 2 | 1 |
+| last720d | 2024-12-11 | 0 | 1 | 51 | 15 | 14 | 1 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for yarn lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:05:12Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:53:11Z._
