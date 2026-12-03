@@ -30,9 +30,9 @@ x install yarn
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install yarn
 
 ## 流行度
 
-- **Star**: 41,460 · **Fork**: 2,694 · **开放 issue**: 6,619 · **贡献者**: 519
+- **Star**: 41,459 · **Fork**: 2,694 · **开放 issue**: 6,619 · **贡献者**: 519
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install yarn
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 360d | 2025-12-06 | 0 | 1 | 1 | 8 | 2 | 1 |
-| last720d | 2024-12-11 | 0 | 1 | 51 | 15 | 14 | 1 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-04 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-06 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 360d | 2025-12-08 | 0 | 1 | 1 | 8 | 2 | 1 |
+| last720d | 2024-12-13 | 0 | 1 | 51 | 15 | 14 | 1 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ yarn 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:53:13Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T00:17:12Z._
