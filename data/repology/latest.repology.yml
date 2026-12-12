@@ -1,3 +1,33 @@
+- repo: raspbian_stable
+  subrepo: main
+  srcname: node-yarnpkg
+  binnames:
+    - yarnpkg
+  visiblename: node-yarnpkg
+  version: 4.1.0
+  origversion: 4.1.0+dfsg-1
+  status: outdated
+  maintainers:
+    - pkg-javascript-devel@lists.alioth.debian.org
+    - izzygaladima@gmail.com
+    - paolo.greppi@libpf.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: node-yarnpkg
+  binnames:
+    - yarnpkg
+  visiblename: node-yarnpkg
+  version: 4.1.0
+  origversion: 4.1.0+dfsg-9
+  status: outdated
+  maintainers:
+    - pkg-javascript-devel@lists.alioth.debian.org
+    - izzygaladima@gmail.com
+    - paolo.greppi@libpf.com
+  categories:
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: yarn-berry
@@ -15,9 +45,9 @@
   srcname: lang-js/yarn
   binname: yarn
   visiblename: yarn
-  version: 4.18.1
+  version: 4.19.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Pluggable Node.js package manager
   maintainers:
     - fallback-mnt-aosc@repology
@@ -265,22 +295,6 @@
     - nix@dimitarnestorov.com
   licenses:
     - BSD-2-Clause
-- repo: openmamba
-  subrepo: base
-  srcname: yarn
-  binnames:
-    - yarn
-  visiblename: yarn
-  version: 4.19.0
-  origversion: 4.19.0-1mamba
-  status: newest
-  summary: Fast, reliable, and secure dependency management
-  maintainers:
-    - silvan@openmamba.org
-  licenses:
-    - BSD
-  categories:
-    - Development/Tools
 - repo: nix_stable_26_05
   srcname: yarn-berry_4
   visiblename: yarn-berry
@@ -295,6 +309,45 @@
   licenses:
     - BSD-2-Clause
 - repo: nix_stable_26_05
+  srcname: yarn-berry_3
+  visiblename: yarn-berry
+  version: 3.8.7
+  origversion: null
+  status: legacy
+  summary: Fast, reliable, and secure dependency management
+  maintainers:
+    - ok@ryota-ka.me
+    - pyrox@pyrox.dev
+    - nix@dimitarnestorov.com
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_26_11
+  srcname: yarn-berry
+  visiblename: yarn-berry
+  version: 4.19.0
+  origversion: null
+  status: newest
+  summary: Fast, reliable, and secure dependency management
+  maintainers:
+    - ok@ryota-ka.me
+    - pyrox@pyrox.dev
+    - nix@dimitarnestorov.com
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_26_11
+  srcname: yarn-berry_4
+  visiblename: yarn-berry
+  version: 4.19.0
+  origversion: null
+  status: newest
+  summary: Fast, reliable, and secure dependency management
+  maintainers:
+    - ok@ryota-ka.me
+    - pyrox@pyrox.dev
+    - nix@dimitarnestorov.com
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_26_11
   srcname: yarn-berry_3
   visiblename: yarn-berry
   version: 3.8.7
@@ -346,8 +399,24 @@
     - nix@dimitarnestorov.com
   licenses:
     - BSD-2-Clause
+- repo: openmamba
+  subrepo: base
+  srcname: yarn
+  binnames:
+    - yarn
+  visiblename: yarn
+  version: 4.19.0
+  origversion: 4.19.0-1mamba
+  status: newest
+  summary: Fast, reliable, and secure dependency management
+  maintainers:
+    - silvan@openmamba.org
+  licenses:
+    - BSD
+  categories:
+    - Development/Tools
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: node-yarnpkg
   binnames:
     - yarnpkg
@@ -362,7 +431,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: node-yarnpkg
   binnames:
     - yarnpkg
@@ -391,36 +460,13 @@
     - paolo.greppi@libpf.com
   categories:
     - javascript
-- repo: raspbian_stable
-  subrepo: main
-  srcname: node-yarnpkg
-  binnames:
-    - yarnpkg
-  visiblename: node-yarnpkg
-  version: 4.1.0
-  origversion: 4.1.0+dfsg-1
+- repo: pld
+  srcname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: 1.22.22-1
   status: outdated
-  maintainers:
-    - pkg-javascript-devel@lists.alioth.debian.org
-    - izzygaladima@gmail.com
-    - paolo.greppi@libpf.com
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: node-yarnpkg
-  binnames:
-    - yarnpkg
-  visiblename: node-yarnpkg
-  version: 4.1.0
-  origversion: 4.1.0+dfsg-9
-  status: outdated
-  maintainers:
-    - pkg-javascript-devel@lists.alioth.debian.org
-    - izzygaladima@gmail.com
-    - paolo.greppi@libpf.com
-  categories:
-    - misc
+  vulnerable: true
 - repo: spack
   srcname: yarn
   visiblename: yarn
@@ -508,22 +554,7 @@
     - yarnpkg
   visiblename: node-yarnpkg
   version: 4.1.0
-  origversion: 4.1.0+dfsg-7ubuntu1
-  status: outdated
-  maintainers:
-    - pkg-javascript-devel@lists.alioth.debian.org
-    - izzygaladima@gmail.com
-    - paolo.greppi@libpf.com
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
-  srcname: node-yarnpkg
-  binnames:
-    - yarnpkg
-  visiblename: node-yarnpkg
-  version: 4.1.0
-  origversion: 4.1.0+dfsg-9ubuntu1
+  origversion: 4.1.0+dfsg-9ubuntu2
   status: outdated
   maintainers:
     - pkg-javascript-devel@lists.alioth.debian.org
@@ -550,29 +581,126 @@
   summary: JavaScript package manager
   licenses:
     - 2-clause BSD License
-- repo: kiss_community
-  subrepo: community
-  srcname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: null
-  status: outdated
-  maintainers:
-    - prathamin@proton.me
-  vulnerable: true
-- repo: alpine_3_17
+- repo: alpine_3_21
   subrepo: community
   srcname: yarn
   binname: yarn
   visiblename: yarn
-  version: 1.22.19
-  origversion: 1.22.19-r0
+  version: 1.22.22
+  origversion: 1.22.22-r1
   status: outdated
   summary: Fast, reliable, and secure dependency management for Node.js
   maintainers:
     - ed@reevoo.com
   licenses:
     - BSD-2-Clause
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yarn
+  binname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: 1.22.22-r1
+  status: outdated
+  summary: Fast, reliable, and secure dependency management for Node.js
+  maintainers:
+    - ed@reevoo.com
+  licenses:
+    - BSD-2-Clause
+  vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: node-yarnpkg
+  binnames:
+    - yarnpkg
+  visiblename: node-yarnpkg
+  version: 1.22.19+~cs24.27.18
+  origversion: 1.22.19+~cs24.27.18-2+deb12u1
+  status: outdated
+  maintainers:
+    - pkg-javascript-devel@lists.alioth.debian.org
+    - paolo.greppi@libpf.com
+  categories:
+    - misc
+  vulnerable: true
+- repo: chocolatey
+  binname: yarn
+  visiblename: Yarn (Install)
+  version: 1.22.22
+  origversion: null
+  status: outdated
+  summary: Package manager for the npm and bower package repositories
+  vulnerable: true
+- repo: chromebrew
+  srcname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: null
+  status: outdated
+  summary: Yarn is a new package manager for JavaScript and an alternative to npm.
+  licenses:
+    - BSD-2
+  vulnerable: true
+- repo: crux_37
+  subrepo: contrib
+  srcname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: null
+  status: outdated
+  summary: a nodejs package manager
+  maintainers:
+    - tbier@posteo.de
+  vulnerable: true
+- repo: crux_38
+  subrepo: contrib
+  srcname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: null
+  status: outdated
+  summary: a nodejs package manager
+  maintainers:
+    - tbier@posteo.de
+  vulnerable: true
+- repo: chimera
+  subrepo: main
+  srcname: yarn
+  binname: yarn-doc
+  visiblename: yarn-doc
+  version: 1.22.22
+  origversion: 1.22.22-r0
+  status: outdated
+  summary: Package manager for Node (documentation) (documentation)
+  licenses:
+    - BSD-2-Clause
+  vulnerable: true
+- repo: freebsd
+  srcname: www/yarn-node22
+  binname: yarn-node22
+  visiblename: www/yarn-node22
+  version: 1.22.22
+  origversion: null
+  status: outdated
+  summary: Package manager for node, alternative to npm
+  maintainers:
+    - tagattie@freebsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: freebsd
+  srcname: www/yarn-node24
+  binname: yarn-node24
+  visiblename: www/yarn-node24
+  version: 1.22.22
+  origversion: null
+  status: outdated
+  summary: Package manager for node, alternative to npm
+  maintainers:
+    - tagattie@freebsd.org
+  categories:
+    - www
   vulnerable: true
 - repo: alpine_3_18
   subrepo: community
@@ -616,20 +744,6 @@
   licenses:
     - BSD-2-Clause
   vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: yarn
-  binname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: 1.22.22-r1
-  status: outdated
-  summary: Fast, reliable, and secure dependency management for Node.js
-  maintainers:
-    - ed@reevoo.com
-  licenses:
-    - BSD-2-Clause
-  vulnerable: true
 - repo: chimera
   subrepo: main
   srcname: yarn
@@ -639,20 +753,6 @@
   origversion: 1.22.22-r0
   status: outdated
   summary: Package manager for Node
-  licenses:
-    - BSD-2-Clause
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yarn
-  binname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: 1.22.22-r1
-  status: outdated
-  summary: Fast, reliable, and secure dependency management for Node.js
-  maintainers:
-    - ed@reevoo.com
   licenses:
     - BSD-2-Clause
   vulnerable: true
@@ -671,6 +771,20 @@
     - BSD-2-Clause
   vulnerable: true
 - repo: alpine_3_24
+  subrepo: community
+  srcname: yarn
+  binname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: 1.22.22-r1
+  status: outdated
+  summary: Fast, reliable, and secure dependency management for Node.js
+  maintainers:
+    - ed@reevoo.com
+  licenses:
+    - BSD-2-Clause
+  vulnerable: true
+- repo: alpine_3_25
   subrepo: community
   srcname: yarn
   binname: yarn
@@ -754,58 +868,6 @@
   licenses:
     - BSD-2-Clause
   vulnerable: true
-- repo: chimera
-  subrepo: main
-  srcname: yarn
-  binname: yarn-doc
-  visiblename: yarn-doc
-  version: 1.22.22
-  origversion: 1.22.22-r0
-  status: outdated
-  summary: Package manager for Node (documentation) (documentation)
-  licenses:
-    - BSD-2-Clause
-  vulnerable: true
-- repo: chocolatey
-  binname: yarn
-  visiblename: Yarn (Install)
-  version: 1.22.22
-  origversion: null
-  status: outdated
-  summary: Package manager for the npm and bower package repositories
-  vulnerable: true
-- repo: chromebrew
-  srcname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: null
-  status: outdated
-  summary: Yarn is a new package manager for JavaScript and an alternative to npm.
-  licenses:
-    - BSD-2
-  vulnerable: true
-- repo: crux_37
-  subrepo: contrib
-  srcname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: null
-  status: outdated
-  summary: a nodejs package manager
-  maintainers:
-    - tbier@posteo.de
-  vulnerable: true
-- repo: crux_38
-  subrepo: contrib
-  srcname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: null
-  status: outdated
-  summary: a nodejs package manager
-  maintainers:
-    - tbier@posteo.de
-  vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
   srcname: node-yarnpkg
@@ -881,20 +943,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: kaos
-  subrepo: apps
-  srcname: yarn
-  binname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: 1.22.22-1
-  status: outdated
-  summary: Fast, reliable, and secure dependency management
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - BSD 2-clause
-  vulnerable: true
 - repo: epel_8
   srcname: yarnpkg
   visiblename: yarnpkg
@@ -948,36 +996,6 @@
   categories:
     - dev-node
   vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: yarnpkg
-  binnames:
-    - yarnpkg
-  visiblename: yarnpkg
-  version: 1.22.19
-  origversion: 1.22.19-7.fc39
-  status: legacy
-  summary: Fast, reliable, and secure dependency management.
-  licenses:
-    - BSD
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_39
-  subrepo: updates
-  srcname: yarnpkg
-  binnames:
-    - yarnpkg
-  visiblename: yarnpkg
-  version: 1.22.22
-  origversion: 1.22.22-5.fc39
-  status: outdated
-  summary: Fast, reliable, and secure dependency management.
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: fedora_40
   subrepo: updates
   srcname: yarnpkg
@@ -1009,13 +1027,13 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_41
-  subrepo: updates
+  subrepo: release
   srcname: yarnpkg
   binnames:
     - yarnpkg
   visiblename: yarnpkg
   version: 1.22.22
-  origversion: 1.22.22-12.fc41
+  origversion: 1.22.22-3.fc41
   status: outdated
   summary: Fast, reliable, and secure dependency management.
   licenses:
@@ -1024,13 +1042,13 @@
     - Unspecified
   vulnerable: true
 - repo: fedora_41
-  subrepo: release
+  subrepo: updates
   srcname: yarnpkg
   binnames:
     - yarnpkg
   visiblename: yarnpkg
   version: 1.22.22
-  origversion: 1.22.22-3.fc41
+  origversion: 1.22.22-12.fc41
   status: outdated
   summary: Fast, reliable, and secure dependency management.
   licenses:
@@ -1143,42 +1161,33 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: freebsd
-  srcname: www/yarn-node22
-  binname: yarn-node22
-  visiblename: www/yarn-node22
-  version: 1.22.19
-  origversion: 1.22.19_2
+- repo: rosa_2019_1
+  subrepo: main/release
+  srcname: yarn
+  binnames:
+    - yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: 1.22.22-3
   status: outdated
-  summary: Package manager for node, alternative to npm
+  summary: Fast, reliable, and secure node dependency management
   maintainers:
-    - bofh@freebsd.org
+    - a.proklov@rosa.ru
+  licenses:
+    - BSD
   categories:
-    - www
-  vulnerable: true
-- repo: freebsd
-  srcname: www/yarn-node24
-  binname: yarn-node24
-  visiblename: www/yarn-node24
-  version: 1.22.19
-  origversion: 1.22.19_2
-  status: outdated
-  summary: Package manager for node, alternative to npm
-  maintainers:
-    - bofh@freebsd.org
-  categories:
-    - www
+    - Development/Tools
   vulnerable: true
 - repo: freebsd
   srcname: www/yarn-node26
   binname: yarn-node26
   visiblename: www/yarn-node26
-  version: 1.22.19
-  origversion: 1.22.19_2
+  version: 1.22.22
+  origversion: null
   status: outdated
   summary: Package manager for node, alternative to npm
   maintainers:
-    - bofh@freebsd.org
+    - tagattie@freebsd.org
   categories:
     - www
   vulnerable: true
@@ -1186,12 +1195,12 @@
   srcname: www/yarn
   binname: yarn
   visiblename: www/yarn
-  version: 1.22.18
-  origversion: 1.22.18_4
+  version: 1.22.22
+  origversion: null
   status: outdated
   summary: Package manager for node, alternative to npm (meta port)
   maintainers:
-    - bofh@freebsd.org
+    - tagattie@freebsd.org
   categories:
     - www
   vulnerable: true
@@ -1219,6 +1228,30 @@
   origversion: null
   status: outdated
   summary: JavaScript package manager
+  vulnerable: true
+- repo: kaos
+  subrepo: apps
+  srcname: yarn
+  binname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: 1.22.22-1
+  status: outdated
+  summary: Fast, reliable, and secure dependency management
+  maintainers:
+    - demm@kaosx.us
+  licenses:
+    - BSD 2-clause
+  vulnerable: true
+- repo: kiss_community
+  subrepo: community
+  srcname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: null
+  status: outdated
+  maintainers:
+    - prathamin@proton.me
   vulnerable: true
 - repo: liguros_stable
   srcname: sys-apps/yarn
@@ -1371,19 +1404,6 @@
     - spdx:BSD-2-Clause
   vulnerable: true
 - repo: nix_stable_24_05
-  srcname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: null
-  status: legacy
-  summary: Fast, reliable, and secure dependency management for javascript
-  maintainers:
-    - jaka@x-truder.net
-    - nix@echooff.de
-  licenses:
-    - BSD-2-Clause
-  vulnerable: true
-- repo: nix_stable_24_05
   srcname: nodePackages.yarn
   visiblename: yarn
   version: 1.22.22
@@ -1410,6 +1430,19 @@
     - BSD-2-Clause
   categories:
     - nodePackages_latest
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: null
+  status: legacy
+  summary: Fast, reliable, and secure dependency management for javascript
+  maintainers:
+    - jaka@x-truder.net
+    - nix@echooff.de
+  licenses:
+    - BSD-2-Clause
   vulnerable: true
 - repo: nix_stable_24_11
   srcname: yarn
@@ -1461,6 +1494,32 @@
     - nix@echooff.de
   licenses:
     - BSD-2-Clause
+  vulnerable: true
+- repo: nix_stable_26_11
+  srcname: yarn
+  visiblename: yarn
+  version: 1.22.22
+  origversion: null
+  status: legacy
+  summary: Fast, reliable, and secure dependency management for javascript
+  maintainers:
+    - nix@echooff.de
+  licenses:
+    - BSD-2-Clause
+  vulnerable: true
+- repo: openeuler_25_03
+  srcname: nodejs-yarn
+  binnames:
+    - nodejs-yarn
+  visiblename: nodejs-yarn
+  version: 1.22.19
+  origversion: 1.22.19-2.oe2503
+  status: outdated
+  summary: Fast, reliable, and secure dependency management for yarn packages.
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: nix_unstable
   srcname: yarn
@@ -1522,20 +1581,6 @@
   visiblename: nodejs-yarn
   version: 1.22.19
   origversion: 1.22.19-2.oe2409
-  status: outdated
-  summary: Fast, reliable, and secure dependency management for yarn packages.
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_25_03
-  srcname: nodejs-yarn
-  binnames:
-    - nodejs-yarn
-  visiblename: nodejs-yarn
-  version: 1.22.19
-  origversion: 1.22.19-2.oe2503
   status: outdated
   summary: Fast, reliable, and secure dependency management for yarn packages.
   licenses:
@@ -1635,18 +1680,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: parabola
-  subrepo: extra
-  srcname: yarn
-  binname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: 1.22.22-2
-  status: outdated
-  summary: Fast, reliable, and secure dependency management
-  licenses:
-    - BSD-2-Clause
-  vulnerable: true
 - repo: pardus_21
   subrepo: main
   srcname: node-yarnpkg
@@ -1701,13 +1734,6 @@
   categories:
     - devel
   vulnerable: true
-- repo: pld
-  srcname: yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: 1.22.22-1
-  status: outdated
-  vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: node-yarnpkg
@@ -1722,38 +1748,6 @@
     - paolo.greppi@libpf.com
   categories:
     - javascript
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: node-yarnpkg
-  binnames:
-    - yarnpkg
-  visiblename: node-yarnpkg
-  version: 1.22.19+~cs24.27.18
-  origversion: 1.22.19+~cs24.27.18-2+deb12u1
-  status: outdated
-  maintainers:
-    - pkg-javascript-devel@lists.alioth.debian.org
-    - paolo.greppi@libpf.com
-  categories:
-    - misc
-  vulnerable: true
-- repo: rosa_2019_1
-  subrepo: main/release
-  srcname: yarn
-  binnames:
-    - yarn
-  visiblename: yarn
-  version: 1.22.22
-  origversion: 1.22.22-3
-  status: outdated
-  summary: Fast, reliable, and secure node dependency management
-  maintainers:
-    - a.proklov@rosa.ru
-  licenses:
-    - BSD
-  categories:
-    - Development/Tools
   vulnerable: true
 - repo: rosa_13
   subrepo: main/release
